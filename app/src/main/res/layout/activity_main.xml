@@ -1,0 +1,106 @@
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F8F6FC"
+    android:padding="20dp">
+
+    <!-- App Title -->
+    <TextView
+        android:id="@+id/txtTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="MyExpenses"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#493B63"
+        android:gravity="center"
+        android:layout_marginTop="15dp"/>
+
+    <!-- Total Expenses -->
+    <TextView
+        android:id="@+id/txtTotal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Total: 0.0"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#8B65B5"
+        android:gravity="center"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="25dp"/>
+
+    <!-- Category Name -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Category Name"
+        android:textColor="#493B63"
+        android:textSize="15sp"
+        android:textStyle="bold"/>
+
+    <EditText
+        android:id="@+id/edtCategoryName"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Enter category name"
+        android:inputType="textCapSentences"
+        android:backgroundTint="#A98BC8"
+        android:padding="10dp"
+        android:layout_marginTop="5dp"
+        android:layout_marginBottom="15dp"/>
+
+    <!-- Monthly Budget -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Monthly Budget"
+        android:textColor="#493B63"
+        android:textSize="15sp"
+        android:textStyle="bold"/>
+
+    <EditText
+        android:id="@+id/edtBudget"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Enter monthly budget"
+        android:inputType="numberDecimal"
+        android:backgroundTint="#A98BC8"
+        android:padding="10dp"
+        android:layout_marginTop="5dp"
+        android:layout_marginBottom="15dp"/>
+
+    <!-- Add Category Button -->
+    <Button
+        android:id="@+id/btnAddCategory"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="Add Category"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#8B65B5"/>
+
+    <!-- Categories Title -->
+    <TextView
+        android:id="@+id/txtCategoriesTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="My Categories"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#493B63"
+        android:layout_marginTop="25dp"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Categories List -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerCategories"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingBottom="10dp"/>
+
+</LinearLayout>

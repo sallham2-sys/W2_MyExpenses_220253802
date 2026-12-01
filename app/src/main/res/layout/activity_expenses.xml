@@ -1,0 +1,94 @@
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F8F6FC"
+    android:padding="20dp">
+
+    <!-- Category Title -->
+    <TextView
+        android:id="@+id/txtCategoryTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Transportation"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        android:textColor="#493B63"
+        android:gravity="center"
+        android:layout_marginTop="15dp"
+        android:layout_marginBottom="25dp"/>
+
+    <!-- Expense Title Label -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Expense Description"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:textColor="#493B63"/>
+
+    <!-- Expense Description -->
+    <EditText
+        android:id="@+id/edtExpenseTitle"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Enter expense description"
+        android:inputType="textCapSentences"
+        android:backgroundTint="#A98BC8"
+        android:padding="10dp"
+        android:layout_marginTop="5dp"
+        android:layout_marginBottom="15dp"/>
+
+    <!-- Amount Label -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Expense Amount"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:textColor="#493B63"/>
+
+    <!-- Expense Amount -->
+    <EditText
+        android:id="@+id/edtExpenseAmount"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Enter amount"
+        android:inputType="numberDecimal"
+        android:backgroundTint="#A98BC8"
+        android:padding="10dp"
+        android:layout_marginTop="5dp"
+        android:layout_marginBottom="15dp"/>
+
+    <!-- Add Expense Button -->
+    <Button
+        android:id="@+id/btnAddExpense"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="Add Expense"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#8B65B5"/>
+
+    <!-- Expenses List Title -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="My Expenses"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#493B63"
+        android:layout_marginTop="25dp"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Expenses RecyclerView -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerExpenses"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingBottom="10dp"/>
+
+</LinearLayout>
